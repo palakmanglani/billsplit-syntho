@@ -1,2 +1,0 @@
-# billsplit-syntho
-billsplit is 
